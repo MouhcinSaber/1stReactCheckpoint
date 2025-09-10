@@ -1,0 +1,7 @@
+.Style {
+    display: flex;
+    flex-direction: column;
+    margin-inline-end: 50vh;
+    height: 50vh;
+    width: 40vh;
+}
